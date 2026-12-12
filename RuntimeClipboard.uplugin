@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.0",
+	"EngineVersion": "5.7",
+	"FriendlyName": "Runtime Clipboard Utility",
+	"Description": "Copy and paste system clipboard text directly from Blueprints. Three simple nodes — Copy Text to Clipboard, Paste Text from Clipboard, Has Clipboard Text — wrap the engine's native platform clipboard with zero C++ required. Works in packaged builds, simulators, and kiosk applications.",
+	"Category": "Programming",
+	"CreatedBy": "HashemGameDev",
+	"CreatedByURL": "https://www.fab.com/sellers/HashemGameDevStore",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"PlatformAllowList": ["Win64"],
+	"Modules": [
+		{
+			"Name": "RuntimeClipboard",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": ["Win64"]
+		}
+	]
+}
